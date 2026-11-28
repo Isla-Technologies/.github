@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a bug or reproducible failure
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Commands, inputs, model/board setup, or UI actions that trigger the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, version/commit, Python/Node/Rust/firmware version, and whether real hardware or simulator was used.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Relevant terminal output or screenshots (remove private paths, tokens, or secrets).
