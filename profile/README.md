@@ -1,8 +1,8 @@
-<img src="https://github.com/Isla-Technologies/.github/raw/main/profile/banner.png" alt="Isla Technologies — technology, robotics and open-source engineering from Penang, Malaysia. Product 01: Luma-1." width="100%">
+<a href="https://isla-demo.vercel.app"><img src="https://github.com/Isla-Technologies/.github/raw/main/profile/banner.png" alt="Isla Technologies — technology, robotics and open-source engineering from Penang, Malaysia. Product 01: Luma-1." width="100%"></a>
 
 Technology R&D and open-source engineering from Penang, Malaysia — building hardware, simulation software, control tooling, and autonomous systems from the ground up.
 
-[Live Luma-1 showcase](https://isla-demo.vercel.app) · [Isla Studio releases](https://github.com/Isla-Technologies/isla-studio/releases/latest) · [Luma-1 robot model](https://github.com/Isla-Technologies/isla-studio/tree/main/robots/luma_1)
+> **[Live Luma-1 showcase](https://isla-demo.vercel.app)** — steer Luma-1 in your browser (MuJoCo WebAssembly, read-only).
 
 ## Open-source repositories
 
