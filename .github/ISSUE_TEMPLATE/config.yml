@@ -1,5 +1,0 @@
-blank_issues_enabled: true
-contact_links:
-  - name: Security or safety vulnerability
-    url: https://github.com/Isla-Technologies/.github/blob/main/SECURITY.md
-    about: Please report security or hardware-safety vulnerabilities privately rather than in a public issue.

@@ -39,11 +39,4 @@ Our first physical platform: a compact (~1 m) legged humanoid robot built around
   </tr>
 </table>
 
-## Contributing & governance
-
-- **Contribute:** Read [CONTRIBUTING.md](https://github.com/Isla-Technologies/.github/blob/main/CONTRIBUTING.md) before opening a pull request.
-- **Security & hardware safety:** See [SECURITY.md](https://github.com/Isla-Technologies/.github/blob/main/SECURITY.md) for private vulnerability reporting.
-- **Support & questions:** See [SUPPORT.md](https://github.com/Isla-Technologies/.github/blob/main/SUPPORT.md).
-- **Code of conduct:** All participants follow our [CODE_OF_CONDUCT.md](https://github.com/Isla-Technologies/.github/blob/main/CODE_OF_CONDUCT.md).
-
 First-generation open hardware and public software tools are MIT-licensed. Brand assets, the organization website source, and next-generation internal R&D remain private.
